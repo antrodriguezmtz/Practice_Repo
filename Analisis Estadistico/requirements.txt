@@ -1,0 +1,6 @@
+pandas
+openpyxl
+seaborn
+matplotlib
+pytest
+scipy 
